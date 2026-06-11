@@ -1,1 +1,3 @@
-Nikita Batale
+Nikita Batalegit init
+git remote add origin https://github.com/nikita123/MyProject.git
+git push -u origin main
